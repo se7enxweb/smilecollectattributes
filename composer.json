@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/smilecollectattributes",
+    "description": "You enable the Information Collector check box for attributes of type Object Relation and File. allow you to select the check box information collector.",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/smilecollectattributes",
+    "authors": [
+        {
+            "name": "brookinsconsulting",
+            "homepage": "https://github.com/brookinsconsulting",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/smilecollectattributes/issues",
+        "source": "https://github.com/se7enxweb/smilecollectattributes"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "smilecollectattributes",
+        "exponential-extension-name": "smilecollectattributes",
+        "ezpublish-legacy-extension-name": "smilecollectattributes"
+    }
+}

@@ -10,6 +10,7 @@ class smilematrixInfo
     {
         return array( 'Name' => 'smile collect attributes',
                       'Version' => '0.1',
+                      'Official status' => 'Approved',
                       'Copyright' => 'Smile',
                       'License'   => '',
                      );
